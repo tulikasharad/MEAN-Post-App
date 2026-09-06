@@ -1,59 +1,213 @@
-# MeanCourse
+# 📱 MEAN Post App
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.12.
+A full-stack social media-style post application built using the **MEAN stack (MongoDB, Express.js, Angular, Node.js)**.
 
-## Development server
+The application allows users to create accounts, authenticate securely, and create, view, edit, and delete posts with image uploads.
 
-To start a local development server, run:
+## ✨ Features
 
+- 🔐 **User Authentication**
+  - User registration and login
+  - Password hashing using bcrypt
+  - JWT-based authentication
+
+- 📝 **Post Management**
+  - Create new posts
+  - View posts
+  - Edit existing posts
+  - Delete posts
+  - Add images to posts
+
+- 🖼️ **Image Upload**
+  - Upload and display images with posts
+  - Backend image storage and serving
+
+- 🔒 **Protected Operations**
+  - Authentication middleware for protected API routes
+  - JWT token-based authorization
+
+- 📄 **Pagination**
+  - Posts are loaded using pagination to improve performance and user experience
+
+- 🎨 **Angular Frontend**
+  - Component-based architecture
+  - Responsive user interface
+  - Angular services for API communication
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- **Angular**
+- **TypeScript**
+- **HTML5**
+- **CSS3**
+- **Angular Material**
+
+### Backend
+
+- **Node.js**
+- **Express.js**
+- **Mongoose**
+- **Multer**
+
+### Database & Authentication
+
+- **MongoDB Atlas**
+- **JWT (JSON Web Tokens)**
+- **bcrypt**
+
+### Development Tools
+
+- Git & GitHub
+- npm
+- Nodemon
+- VS Code
+
+## 🏗️ Project Structure
+
+```text
+MEAN-Post-App/
+│
+├── backend/
+│   ├── controllers/
+│   │   ├── post.js
+│   │   └── user.js
+│   │
+│   ├── middleware/
+│   │   ├── check-auth.js
+│   │   └── file.js
+│   │
+│   ├── models/
+│   │   ├── post.js
+│   │   └── user.js
+│   │
+│   ├── routes/
+│   │   ├── post.js
+│   │   └── user.js
+│   │
+│   ├── images/
+│   ├── app.js
+│   └── server.js
+│
+├── src/
+│   ├── app/
+│   │   ├── auth/
+│   │   │   ├── login/
+│   │   │   └── signup/
+│   │   │
+│   │   ├── error/
+│   │   ├── header/
+│   │   ├── home/
+│   │   └── posts/
+│   │       ├── post-create/
+│   │       └── post-list/
+│   │
+│   ├── environments/
+│   ├── index.html
+│   ├── main.ts
+│   └── styles.css
+│
+├── .gitignore
+├── angular.json
+├── package.json
+├── package-lock.json
+├── README.md
+├── tsconfig.app.json
+├── tsconfig.json
+└──tsconfig.spec.json
+
+## 🔐 Authentication Flow
+
+The application uses **JWT-based authentication**.
+
+1. A user registers with an email and password.
+2. The password is securely hashed using bcrypt before being stored.
+3. During login, the credentials are verified.
+4. A JWT token is generated after successful authentication.
+5. The Angular application stores the authentication token.
+6. An HTTP interceptor attaches the token to authenticated API requests.
+7. Backend middleware verifies the token before allowing protected operations.
+
+## ⚙️ Environment Variables
+
+Sensitive information such as database credentials and JWT secrets is **not committed to this repository**.
+
+Create a `.env` file inside the `backend` directory:
+
+```env
+MONGO_ATLAS_PW=your-mongodb-password
+JWT_KEY=your-secret-key
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Angular CLI
+- MongoDB Atlas account
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/tulikasharad/MEAN-Post-App.git
+cd MEAN-Post-App
+
+### 2. Install Dependencies
+
+```bash
+npm install
+
+### 3. Configure Environment Variables
+
+Create a file named `.env` inside the `backend` directory and add your MongoDB and JWT configuration.
+
+```env
+MONGO_ATLAS_PW=your-mongodb-password
+JWT_KEY=your-secret-key
+
+### 4. Start the Backend
+```bash
+npm run start:server
+
+### 5. Start the Angular Application
+Open a separate terminal and run:
 ```bash
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+The Angular application will be available at:
+http://localhost:4200
 
-## Code scaffolding
+## 🔌 API Overview
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+### Authentication
 
-```bash
-ng generate component component-name
-```
+```text
+POST /api/user/signup
+POST /api/user/login
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+### Posts
+```text
+GET    /api/posts
+POST   /api/posts
+PUT    /api/posts/:id
+DELETE /api/posts/:id
 
-```bash
-ng generate --help
-```
+Authenticated endpoints require a valid JWT token.
 
-## Building
+## 🧠 What I Learned
+This project provided practical experience with:
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Building a full-stack application using the MEAN stack
+Developing REST APIs with Node.js and Express
+Connecting an Angular frontend to a backend API
+Working with MongoDB and Mongoose
+Implementing JWT authentication
+Password hashing with bcrypt
+Protecting backend routes using authentication middleware
+Handling image uploads with Multer
+Managing API requests using Angular services
+Using HTTP interceptors for authentication
+Working with Git and GitHub
+Managing environment variables and sensitive credentials
