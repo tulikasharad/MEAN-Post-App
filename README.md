@@ -1,10 +1,10 @@
-# 📱 MEAN Post App
+#📱 MEAN Post App
 
 A full-stack social media-style post application built using the **MEAN stack (MongoDB, Express.js, Angular, Node.js)**.
 
 The application allows users to create accounts, authenticate securely, and create, view, edit, and delete posts with image uploads.
 
-## ✨ Features
+##✨ Features
 
 - 🔐 **User Authentication**
   - User registration and login
@@ -34,7 +34,7 @@ The application allows users to create accounts, authenticate securely, and crea
   - Responsive user interface
   - Angular services for API communication
 
-## 🛠️ Tech Stack
+##🛠️ Tech Stack
 
 ### Frontend
 
@@ -64,7 +64,7 @@ The application allows users to create accounts, authenticate securely, and crea
 - Nodemon
 - VS Code
 
-## 🏗️ Project Structure
+##🏗️ Project Structure
 
 ```text
 MEAN-Post-App/
@@ -116,8 +116,9 @@ MEAN-Post-App/
 ├── tsconfig.app.json
 ├── tsconfig.json
 └──tsconfig.spec.json
+```
 
-## 🔐 Authentication Flow
+##🔐 Authentication Flow
 
 The application uses **JWT-based authentication**.
 
@@ -129,7 +130,7 @@ The application uses **JWT-based authentication**.
 6. An HTTP interceptor attaches the token to authenticated API requests.
 7. Backend middleware verifies the token before allowing protected operations.
 
-## ⚙️ Environment Variables
+##⚙️ Environment Variables
 
 Sensitive information such as database credentials and JWT secrets is **not committed to this repository**.
 
@@ -139,7 +140,7 @@ Create a `.env` file inside the `backend` directory:
 MONGO_ATLAS_PW=your-mongodb-password
 JWT_KEY=your-secret-key
 
-## 🚀 Getting Started
+##🚀 Getting Started
 
 ### Prerequisites
 
@@ -168,7 +169,7 @@ MONGO_ATLAS_PW=your-mongodb-password
 JWT_KEY=your-secret-key
 
 ### 4. Start the Backend
-```bash
+```bash s
 npm run start:server
 
 ### 5. Start the Angular Application
