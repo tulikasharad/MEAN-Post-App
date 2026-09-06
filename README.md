@@ -204,17 +204,16 @@ Authenticated endpoints require a valid JWT token.
 
 ## 🧠 What I Learned
 This project provided practical experience with:
-```text
-Building a full-stack application using the MEAN stack
-Developing REST APIs with Node.js and Express
-Connecting an Angular frontend to a backend API
-Working with MongoDB and Mongoose
-Implementing JWT authentication
-Password hashing with bcrypt
-Protecting backend routes using authentication middleware
-Handling image uploads with Multer
-Managing API requests using Angular services
-Using HTTP interceptors for authentication
-Working with Git and GitHub
-Managing environment variables and sensitive credentials
-```
+
+- Building a full-stack application using the MEAN stack
+- Developing REST APIs with Node.js and Express
+- Connecting an Angular frontend to a backend API
+- Working with MongoDB and Mongoose
+- Implementing JWT authentication
+- Password hashing with bcrypt
+- Protecting backend routes using authentication middleware
+- Handling image uploads with Multer
+- Managing API requests using Angular services
+- Using HTTP interceptors for authentication
+- Working with Git and GitHub
+- Managing environment variables and sensitive credentials
