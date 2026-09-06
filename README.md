@@ -1,10 +1,10 @@
-#📱 MEAN Post App
+# 📱 MEAN Post App
 
 A full-stack social media-style post application built using the **MEAN stack (MongoDB, Express.js, Angular, Node.js)**.
 
 The application allows users to create accounts, authenticate securely, and create, view, edit, and delete posts with image uploads.
-
-##✨ Features
+ 
+## ✨ Features
 
 - 🔐 **User Authentication**
   - User registration and login
@@ -34,7 +34,7 @@ The application allows users to create accounts, authenticate securely, and crea
   - Responsive user interface
   - Angular services for API communication
 
-##🛠️ Tech Stack
+## 🛠️ Tech Stack
 
 ### Frontend
 
@@ -64,7 +64,7 @@ The application allows users to create accounts, authenticate securely, and crea
 - Nodemon
 - VS Code
 
-##🏗️ Project Structure
+## 🏗️ Project Structure
 
 ```text
 MEAN-Post-App/
@@ -118,7 +118,7 @@ MEAN-Post-App/
 └──tsconfig.spec.json
 ```
 
-##🔐 Authentication Flow
+## 🔐 Authentication Flow
 
 The application uses **JWT-based authentication**.
 
@@ -130,7 +130,7 @@ The application uses **JWT-based authentication**.
 6. An HTTP interceptor attaches the token to authenticated API requests.
 7. Backend middleware verifies the token before allowing protected operations.
 
-##⚙️ Environment Variables
+## ⚙️ Environment Variables
 
 Sensitive information such as database credentials and JWT secrets is **not committed to this repository**.
 
@@ -139,8 +139,8 @@ Create a `.env` file inside the `backend` directory:
 ```env
 MONGO_ATLAS_PW=your-mongodb-password
 JWT_KEY=your-secret-key
-
-##🚀 Getting Started
+```
+## 🚀 Getting Started
 
 ### Prerequisites
 
@@ -154,11 +154,12 @@ JWT_KEY=your-secret-key
 ```bash
 git clone https://github.com/tulikasharad/MEAN-Post-App.git
 cd MEAN-Post-App
-
+```
 ### 2. Install Dependencies
 
 ```bash
 npm install
+```
 
 ### 3. Configure Environment Variables
 
@@ -167,15 +168,18 @@ Create a file named `.env` inside the `backend` directory and add your MongoDB a
 ```env
 MONGO_ATLAS_PW=your-mongodb-password
 JWT_KEY=your-secret-key
+```
 
 ### 4. Start the Backend
 ```bash s
 npm run start:server
+```
 
 ### 5. Start the Angular Application
 Open a separate terminal and run:
 ```bash
 ng serve
+```
 
 The Angular application will be available at:
 http://localhost:4200
@@ -187,6 +191,7 @@ http://localhost:4200
 ```text
 POST /api/user/signup
 POST /api/user/login
+```
 
 ### Posts
 ```text
@@ -194,7 +199,7 @@ GET    /api/posts
 POST   /api/posts
 PUT    /api/posts/:id
 DELETE /api/posts/:id
-
+```
 Authenticated endpoints require a valid JWT token.
 
 ## 🧠 What I Learned
