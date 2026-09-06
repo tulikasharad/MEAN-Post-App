@@ -1,5 +1,9 @@
 const jwt = require("jsonwebtoken");
-const jwtSecret = process.env.JWT_KEY || "development-secret-change-me";
+const jwtSecret = process.env.JWT_KEY;
+
+if (!jwtSecret) {
+  throw new Error("JWT_KEY environment variable is not set");
+}
 
 module.exports = (req, res, next) => {
   try {
