@@ -159,6 +159,9 @@ cd MEAN-Post-App
 
 ```bash
 npm install
+cd backend
+npm install
+cd ..
 ```
 
 ### 3. Configure Environment Variables
@@ -166,8 +169,9 @@ npm install
 Create a file named `.env` inside the `backend` directory and add your MongoDB and JWT configuration.
 
 ```env
-MONGO_ATLAS_PW=your-mongodb-password
 JWT_KEY=your-secret-key
+MONGO_ATLAS_PW=not-used
+MONGO_URI=mongodb://127.0.0.1:27017/mean-course
 ```
 
 ### 4. Start the Backend
@@ -178,7 +182,7 @@ npm run start:server
 ### 5. Start the Angular Application
 Open a separate terminal and run:
 ```bash
-ng serve
+npm start
 ```
 
 The Angular application will be available at:
